@@ -12,8 +12,8 @@ permissions:
 
 env:
   AWS_REGION: us-east-2
-  ECR_FRONTEND: nexamarket-frontend
-  ECR_BACKEND: nexamarket-backend
+  ECR_FRONTEND: nexamarket-ecommerce-frontend
+  ECR_BACKEND: nexamarket-ecommerce-backend
 
 jobs:
 
